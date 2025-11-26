@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li>Home</li>
+          <li>Users</li>
+          <li>Settings</li>
+        </ul>
+      </aside>
+
+      <!-- Main Area -->
+      <div class="main-area">
+        <!-- Navbar -->
+        <header class="navbar">
+          <h1>Dashboard</h1>
+          <button class="btn" id="openModalBtn">Add User</button>
+        </header>
+
+        <!-- Cards -->
+        <div class="cards-grid">
+          <div class="card">
+            <h3>Users</h3>
+            <p id="usersCount">5</p>
+          </div>
+          <div class="card">
+            <h3>Sales</h3>
+            <p>120</p>
+          </div>
+          <div class="card">
+            <h3>Orders</h3>
+            <p>75</p>
+          </div>
+        </div>
+
+        <!-- Table -->
+        <table class="user-table">
+          <thead>
+            <tr>
+              <th>User Number</th>
+              <th>User Name</th>
+            </tr>
+          </thead>
+          <tbody id="usersTableBody">
+            <tr>
+              <td>1</td>
+              <td>Shahd</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Doha</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Roaa</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Reham</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Basma</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal-overlay hidden" id="modalOverlay">
+      <div class="modal-box" id="modalBox">
+        <h2>Add User</h2>
+        <input type="text" id="usernameInput" placeholder="User Name" />
+
+        <div class="modal-buttons">
+          <button id="saveUserBtn">Save</button>
+          <button id="closeModalBtn">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="file.js"></script>
+  </body>
+</html>
